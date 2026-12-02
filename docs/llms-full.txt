@@ -17,6 +17,6 @@ VibeShield v7.0 is a zero-dependency Node.js 20+ security scanner and online wor
 
 ## Pricing (Launch Special — Zero Subscriptions)
 - Free Online 6-Phase Scanner & MIT CLI: $0 (https://shipbastion.com/)
-- Single-App Fix Unlock: $2 Launch Special (regularly $9, one-time) — https://api.shipbastion.com/go/gumroad/vibeshield
-- OmniForge Complete 3-in-1 Suite: $5 Launch Special (regularly $29, one-time) — https://api.shipbastion.com/go/gumroad/launch-stack
+- Single-App Fix Unlock: $2 Launch Special (regularly $9, one-time) — https://shipbastion.com/#pricing
+- OmniForge Complete 3-in-1 Suite: $5 Launch Special (regularly $29, one-time) — https://shipbastion.com/#pricing
 - BrandShield v6.2 (78 TLDs + 17 Aftermarket Marketplaces): 100% Free Forever — https://brand.shipbastion.com/

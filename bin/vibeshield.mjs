@@ -20,8 +20,8 @@ import { scanApp, ENGINE_VERSION, SECRET_RULES } from "../src/scanner-engine.mjs
 
 const VERSION = "7.0.0";
 const WEB_APP = "https://shipbastion.com";
-const PRO_GUMROAD = "https://api.shipbastion.com/go/gumroad/vibeshield";
-const STACK_GUMROAD = "https://api.shipbastion.com/go/gumroad/launch-stack";
+const PRO_GUMROAD = "https://shipbastion.com/#pricing";
+const STACK_GUMROAD = "https://shipbastion.com/#pricing";
 
 const C = {
   reset: "\x1b[0m",
